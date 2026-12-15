@@ -1,5 +1,5 @@
 const configuredUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-const siteUrl = (configuredUrl || "https://luckyscanoeandcabin.com").replace(/\/+$/, "");
+const siteUrl = (configuredUrl?.replace(/^https:\/\/luckyscanoeandcabin\.com\/?$/, "https://www.luckyscanoeandcabin.com") || "https://www.luckyscanoeandcabin.com").replace(/\/+$/, "");
 
 export const site = {
   name: "Lucky's Canoe Rental",
@@ -9,7 +9,7 @@ export const site = {
   locale: "en_US",
   language: "en-US",
   description:
-    "Canoe, kayak, tube, and raft rentals, cabin rentals, and camping on the Caddo River near Glenwood, Arkansas.",
+    "Plan a Caddo River float near Glenwood, Arkansas. Compare canoe, kayak, tube and raft rentals, then explore cabins and camping at Lucky’s.",
   phoneDisplay: "870-356-2772",
   phoneE164: "+18703562772",
   phoneHref: "tel:+18703562772",
